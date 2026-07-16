@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+
+# Node (frontend)
+node_modules/
+dist/
+*.local
+
+# .NET (backend)
+bin/
+obj/
+*.user
+
+# Env / secrets
+appsettings.*.local.json
+.env
+.env.local
